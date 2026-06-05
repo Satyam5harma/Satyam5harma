@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Satyam Sharma 👋
 
-<!--
-**Satyam5harma/Satyam5harma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building AI-powered applications with Python
+- Learning GenAI, LangChain, RAG, and LLMs
+- Interested in NLP and AI Engineering
+- Exploring FastAPI, Next.js, and Ollama
+
+## Tech Stack
+
+Python • FastAPI • Next.js • Ollama • LangChain • Git • GitHub • SQL
+
+## Featured Projects
+
+### QuantMind AI
+GPT-style AI assistant powered by local LLMs using FastAPI, Next.js, and Ollama.
+
+🔗 https://github.com/Satyam5harma/QuantMind-AI
